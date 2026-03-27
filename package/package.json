@@ -1,0 +1,23 @@
+{
+  "name": "date-utils",
+  "version": "1.0.0",
+  "description": "Lightweight date manipulation utilities for Node.js",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./date-utils": "./src/date-utils.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "date",
+    "datetime",
+    "format",
+    "utilities",
+    "manipulation"
+  ],
+  "author": "",
+  "license": "ISC"
+}
